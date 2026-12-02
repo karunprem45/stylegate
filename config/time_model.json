@@ -1,0 +1,7 @@
+{
+  "_note": "Editable assumptions for the editor-time estimate. Change these to match a real team.",
+  "manual_minutes_per_doc": 12,
+  "minutes_per_flag_reviewed": 1.0,
+  "minutes_per_missed_issue": 6.0,
+  "skim_minutes_per_doc": 3
+}

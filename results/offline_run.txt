@@ -1,0 +1,14 @@
+skipping hybrid_llm: ANTHROPIC_API_KEY is not set
+skipping llm_all: ANTHROPIC_API_KEY is not set
+
+400 documents, 418 planted issues (rule issues per document, claims per sentence)
+
+setup             precision  recall  false flags  missed  hours saved
+rules_only            1.000   0.722            0     116         43.4
+rules_heuristic       0.416   0.883          519      49         40.3
+
+unsupported_claim only:
+  rules_only        caught 0, false flags 0, missed 116
+  rules_heuristic   caught 67, false flags 519, missed 49
+
+saved results/eval_results.json

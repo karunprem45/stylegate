@@ -1,0 +1,7 @@
+{
+  "required_sections": ["Summary", "Methodology", "Sources"],
+  "max_title_words": 14,
+  "min_tags": 1,
+  "max_tags": 3,
+  "forecast_types_need_period": ["Market Forecast"]
+}

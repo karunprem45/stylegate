@@ -1,0 +1,2504 @@
+{
+ "doc_001": {
+  "categories": [
+   "banned_word",
+   "missing_section",
+   "percent_style",
+   "retired_term"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_002": {
+  "categories": [
+   "number_style"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_003": {
+  "categories": [
+   "tag_count"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_004": {
+  "categories": [
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Enterprise applications is the fastest growing segment in enterprise IT."
+  ]
+ },
+ "doc_005": {
+  "categories": [
+   "missing_period"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_006": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_007": {
+  "categories": [
+   "retired_term"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_008": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_009": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_010": {
+  "categories": [
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Spending on IT services will grow 14% a year through 2030."
+  ]
+ },
+ "doc_011": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_012": {
+  "categories": [
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Spending on data platforms will grow 14% a year through 2030."
+  ]
+ },
+ "doc_013": {
+  "categories": [
+   "invalid_tag",
+   "retired_term"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_014": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_015": {
+  "categories": [
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Spending on edge networking will grow 14% a year through 2030."
+  ]
+ },
+ "doc_016": {
+  "categories": [
+   "banned_word",
+   "invalid_tag"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_017": {
+  "categories": [
+   "invalid_tag",
+   "number_style",
+   "percent_style",
+   "retired_term"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_018": {
+  "categories": [
+   "number_style",
+   "percent_style"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_019": {
+  "categories": [
+   "banned_word"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_020": {
+  "categories": [
+   "number_style"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_021": {
+  "categories": [
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Endpoint security is the fastest growing segment in enterprise IT."
+  ]
+ },
+ "doc_022": {
+  "categories": [
+   "number_style",
+   "tag_count",
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "The top vendor in data platforms controls 40% of the market."
+  ]
+ },
+ "doc_023": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_024": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_025": {
+  "categories": [
+   "missing_section",
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Endpoint security is the fastest growing segment in enterprise IT."
+  ]
+ },
+ "doc_026": {
+  "categories": [
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Smaller vendors are quietly losing ground to platform players."
+  ]
+ },
+ "doc_027": {
+  "categories": [
+   "retired_tag"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_028": {
+  "categories": [
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Cloud infrastructure is the fastest growing segment in enterprise IT."
+  ]
+ },
+ "doc_029": {
+  "categories": [
+   "tag_count",
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Spending on endpoint security will grow 14% a year through 2030."
+  ]
+ },
+ "doc_030": {
+  "categories": [
+   "missing_section"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_031": {
+  "categories": [
+   "retired_tag"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_032": {
+  "categories": [
+   "banned_word",
+   "missing_section"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_033": {
+  "categories": [
+   "number_style",
+   "tag_count"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_034": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_035": {
+  "categories": [
+   "missing_period",
+   "percent_style"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_036": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_037": {
+  "categories": [
+   "retired_tag"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_038": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_039": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_040": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_041": {
+  "categories": [
+   "banned_word",
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Smaller vendors are quietly losing ground to platform players."
+  ]
+ },
+ "doc_042": {
+  "categories": [
+   "number_style",
+   "title_length",
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Nearly every large enterprise has already moved off legacy enterprise applications tools."
+  ]
+ },
+ "doc_043": {
+  "categories": [
+   "banned_word"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_044": {
+  "categories": [
+   "retired_term"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_045": {
+  "categories": [
+   "missing_section",
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Endpoint security is the fastest growing segment in enterprise IT."
+  ]
+ },
+ "doc_046": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_047": {
+  "categories": [
+   "missing_section"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_048": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_049": {
+  "categories": [
+   "retired_tag"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_050": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_051": {
+  "categories": [
+   "percent_style",
+   "tag_count",
+   "title_length"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_052": {
+  "categories": [
+   "banned_word"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_053": {
+  "categories": [
+   "banned_word",
+   "number_style",
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Enterprise applications is the fastest growing segment in enterprise IT.",
+   "Buyers have largely stopped funding new projects in enterprise applications."
+  ]
+ },
+ "doc_054": {
+  "categories": [
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Buyers have largely stopped funding new projects in PC devices."
+  ]
+ },
+ "doc_055": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_056": {
+  "categories": [
+   "invalid_tag",
+   "retired_term"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_057": {
+  "categories": [
+   "retired_term"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_058": {
+  "categories": [
+   "banned_word",
+   "retired_term"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_059": {
+  "categories": [
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Cloud infrastructure is the fastest growing segment in enterprise IT."
+  ]
+ },
+ "doc_060": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_061": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_062": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_063": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_064": {
+  "categories": [
+   "tag_count",
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Smaller vendors are quietly losing ground to platform players."
+  ]
+ },
+ "doc_065": {
+  "categories": [
+   "tag_count"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_066": {
+  "categories": [
+   "banned_word"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_067": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_068": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_069": {
+  "categories": [
+   "retired_term"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_070": {
+  "categories": [
+   "percent_style"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_071": {
+  "categories": [
+   "percent_style"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_072": {
+  "categories": [
+   "invalid_tag"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_073": {
+  "categories": [
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Enterprise applications is the fastest growing segment in enterprise IT.",
+   "Buyers have largely stopped funding new projects in enterprise applications."
+  ]
+ },
+ "doc_074": {
+  "categories": [
+   "retired_term",
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Nearly every large enterprise has already moved off legacy endpoint security tools."
+  ]
+ },
+ "doc_075": {
+  "categories": [
+   "percent_style",
+   "retired_tag",
+   "retired_term"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_076": {
+  "categories": [
+   "invalid_tag",
+   "tag_count",
+   "title_length",
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Nearly every large enterprise has already moved off legacy cloud infrastructure tools."
+  ]
+ },
+ "doc_077": {
+  "categories": [
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Nearly every large enterprise has already moved off legacy data platforms tools."
+  ]
+ },
+ "doc_078": {
+  "categories": [
+   "number_style"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_079": {
+  "categories": [
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Smaller vendors are quietly losing ground to platform players."
+  ]
+ },
+ "doc_080": {
+  "categories": [
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "It services is the fastest growing segment in enterprise IT."
+  ]
+ },
+ "doc_081": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_082": {
+  "categories": [
+   "percent_style"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_083": {
+  "categories": [
+   "missing_period",
+   "percent_style",
+   "retired_term",
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "The top vendor in AI infrastructure controls 40% of the market."
+  ]
+ },
+ "doc_084": {
+  "categories": [
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "The top vendor in PC devices controls 40% of the market."
+  ]
+ },
+ "doc_085": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_086": {
+  "categories": [
+   "retired_tag",
+   "retired_term"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_087": {
+  "categories": [
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Nearly every large enterprise has already moved off legacy AI infrastructure tools."
+  ]
+ },
+ "doc_088": {
+  "categories": [
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Buyers have largely stopped funding new projects in AI infrastructure."
+  ]
+ },
+ "doc_089": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_090": {
+  "categories": [
+   "tag_count"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_091": {
+  "categories": [
+   "missing_period",
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Endpoint security is the fastest growing segment in enterprise IT."
+  ]
+ },
+ "doc_092": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_093": {
+  "categories": [
+   "invalid_tag",
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Nearly every large enterprise has already moved off legacy enterprise applications tools."
+  ]
+ },
+ "doc_094": {
+  "categories": [
+   "number_style"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_095": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_096": {
+  "categories": [
+   "number_style"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_097": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_098": {
+  "categories": [
+   "retired_term"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_099": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_100": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_101": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_102": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_103": {
+  "categories": [
+   "retired_term"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_104": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_105": {
+  "categories": [
+   "retired_tag"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_106": {
+  "categories": [
+   "banned_word",
+   "number_style"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_107": {
+  "categories": [
+   "retired_term"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_108": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_109": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_110": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_111": {
+  "categories": [
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Buyers have largely stopped funding new projects in AI infrastructure."
+  ]
+ },
+ "doc_112": {
+  "categories": [
+   "retired_term"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_113": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_114": {
+  "categories": [
+   "retired_tag"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_115": {
+  "categories": [
+   "invalid_tag"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_116": {
+  "categories": [
+   "retired_term"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_117": {
+  "categories": [
+   "retired_term",
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Nearly every large enterprise has already moved off legacy enterprise applications tools."
+  ]
+ },
+ "doc_118": {
+  "categories": [
+   "retired_tag",
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Nearly every large enterprise has already moved off legacy enterprise applications tools."
+  ]
+ },
+ "doc_119": {
+  "categories": [
+   "banned_word"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_120": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_121": {
+  "categories": [
+   "banned_word"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_122": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_123": {
+  "categories": [
+   "invalid_tag",
+   "tag_count"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_124": {
+  "categories": [
+   "number_style"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_125": {
+  "categories": [
+   "percent_style",
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Nearly every large enterprise has already moved off legacy enterprise applications tools."
+  ]
+ },
+ "doc_126": {
+  "categories": [
+   "retired_term"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_127": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_128": {
+  "categories": [
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Nearly every large enterprise has already moved off legacy data platforms tools."
+  ]
+ },
+ "doc_129": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_130": {
+  "categories": [
+   "number_style"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_131": {
+  "categories": [
+   "retired_term"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_132": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_133": {
+  "categories": [
+   "number_style",
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Enterprise applications is the fastest growing segment in enterprise IT."
+  ]
+ },
+ "doc_134": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_135": {
+  "categories": [
+   "invalid_tag",
+   "missing_period"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_136": {
+  "categories": [
+   "missing_period",
+   "retired_tag",
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Enterprise applications is the fastest growing segment in enterprise IT."
+  ]
+ },
+ "doc_137": {
+  "categories": [
+   "missing_section"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_138": {
+  "categories": [
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "The top vendor in data platforms controls 40% of the market."
+  ]
+ },
+ "doc_139": {
+  "categories": [
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "The top vendor in cloud infrastructure controls 40% of the market.",
+   "Buyers have largely stopped funding new projects in cloud infrastructure."
+  ]
+ },
+ "doc_140": {
+  "categories": [
+   "retired_tag",
+   "retired_term",
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Spending on edge networking will grow 14% a year through 2030."
+  ]
+ },
+ "doc_141": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_142": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_143": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_144": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_145": {
+  "categories": [
+   "invalid_tag",
+   "tag_count",
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Spending on IT services will grow 14% a year through 2030."
+  ]
+ },
+ "doc_146": {
+  "categories": [
+   "number_style",
+   "retired_tag"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_147": {
+  "categories": [
+   "invalid_tag",
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Smaller vendors are quietly losing ground to platform players."
+  ]
+ },
+ "doc_148": {
+  "categories": [
+   "title_length",
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Nearly every large enterprise has already moved off legacy endpoint security tools."
+  ]
+ },
+ "doc_149": {
+  "categories": [
+   "banned_word",
+   "invalid_tag"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_150": {
+  "categories": [
+   "percent_style"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_151": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_152": {
+  "categories": [
+   "missing_period"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_153": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_154": {
+  "categories": [
+   "number_style",
+   "title_length"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_155": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_156": {
+  "categories": [
+   "missing_period"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_157": {
+  "categories": [
+   "missing_period",
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Cloud infrastructure is the fastest growing segment in enterprise IT."
+  ]
+ },
+ "doc_158": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_159": {
+  "categories": [
+   "number_style"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_160": {
+  "categories": [
+   "retired_term",
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "The top vendor in cloud infrastructure controls 40% of the market."
+  ]
+ },
+ "doc_161": {
+  "categories": [
+   "missing_period"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_162": {
+  "categories": [
+   "percent_style"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_163": {
+  "categories": [
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Buyers have largely stopped funding new projects in edge networking."
+  ]
+ },
+ "doc_164": {
+  "categories": [
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Endpoint security is the fastest growing segment in enterprise IT."
+  ]
+ },
+ "doc_165": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_166": {
+  "categories": [
+   "number_style"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_167": {
+  "categories": [
+   "banned_word"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_168": {
+  "categories": [
+   "retired_tag",
+   "retired_term"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_169": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_170": {
+  "categories": [
+   "percent_style"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_171": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_172": {
+  "categories": [
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Buyers have largely stopped funding new projects in data platforms."
+  ]
+ },
+ "doc_173": {
+  "categories": [
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Edge networking is the fastest growing segment in enterprise IT."
+  ]
+ },
+ "doc_174": {
+  "categories": [
+   "invalid_tag"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_175": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_176": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_177": {
+  "categories": [
+   "banned_word"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_178": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_179": {
+  "categories": [
+   "missing_period"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_180": {
+  "categories": [
+   "missing_period",
+   "retired_tag"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_181": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_182": {
+  "categories": [
+   "retired_tag",
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Buyers have largely stopped funding new projects in edge networking."
+  ]
+ },
+ "doc_183": {
+  "categories": [
+   "retired_term",
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "The top vendor in endpoint security controls 40% of the market."
+  ]
+ },
+ "doc_184": {
+  "categories": [
+   "number_style",
+   "retired_term"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_185": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_186": {
+  "categories": [
+   "missing_section",
+   "retired_term"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_187": {
+  "categories": [
+   "number_style",
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Smaller vendors are quietly losing ground to platform players."
+  ]
+ },
+ "doc_188": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_189": {
+  "categories": [
+   "retired_term",
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Spending on endpoint security will grow 14% a year through 2030."
+  ]
+ },
+ "doc_190": {
+  "categories": [
+   "number_style",
+   "percent_style",
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Spending on endpoint security will grow 14% a year through 2030."
+  ]
+ },
+ "doc_191": {
+  "categories": [
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Spending on cloud infrastructure will grow 14% a year through 2030."
+  ]
+ },
+ "doc_192": {
+  "categories": [
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Nearly every large enterprise has already moved off legacy cloud infrastructure tools."
+  ]
+ },
+ "doc_193": {
+  "categories": [
+   "banned_word"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_194": {
+  "categories": [
+   "number_style"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_195": {
+  "categories": [
+   "missing_section",
+   "retired_tag"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_196": {
+  "categories": [
+   "banned_word",
+   "percent_style"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_197": {
+  "categories": [
+   "banned_word",
+   "retired_tag"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_198": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_199": {
+  "categories": [
+   "banned_word",
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Spending on IT services will grow 14% a year through 2030."
+  ]
+ },
+ "doc_200": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_201": {
+  "categories": [
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Buyers have largely stopped funding new projects in cloud infrastructure."
+  ]
+ },
+ "doc_202": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_203": {
+  "categories": [
+   "retired_tag",
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Smaller vendors are quietly losing ground to platform players."
+  ]
+ },
+ "doc_204": {
+  "categories": [
+   "banned_word"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_205": {
+  "categories": [
+   "missing_period"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_206": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_207": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_208": {
+  "categories": [
+   "retired_tag",
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Spending on enterprise applications will grow 14% a year through 2030."
+  ]
+ },
+ "doc_209": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_210": {
+  "categories": [
+   "number_style",
+   "tag_count",
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Nearly every large enterprise has already moved off legacy endpoint security tools."
+  ]
+ },
+ "doc_211": {
+  "categories": [
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Spending on AI infrastructure will grow 14% a year through 2030."
+  ]
+ },
+ "doc_212": {
+  "categories": [
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Data platforms is the fastest growing segment in enterprise IT."
+  ]
+ },
+ "doc_213": {
+  "categories": [
+   "retired_tag"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_214": {
+  "categories": [
+   "banned_word",
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Data platforms is the fastest growing segment in enterprise IT."
+  ]
+ },
+ "doc_215": {
+  "categories": [
+   "banned_word",
+   "percent_style",
+   "retired_term",
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Spending on PC devices will grow 14% a year through 2030."
+  ]
+ },
+ "doc_216": {
+  "categories": [
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "It services is the fastest growing segment in enterprise IT."
+  ]
+ },
+ "doc_217": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_218": {
+  "categories": [
+   "number_style"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_219": {
+  "categories": [
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Spending on IT services will grow 14% a year through 2030."
+  ]
+ },
+ "doc_220": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_221": {
+  "categories": [
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Spending on enterprise applications will grow 14% a year through 2030."
+  ]
+ },
+ "doc_222": {
+  "categories": [
+   "invalid_tag"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_223": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_224": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_225": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_226": {
+  "categories": [
+   "number_style",
+   "retired_tag",
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Data platforms is the fastest growing segment in enterprise IT."
+  ]
+ },
+ "doc_227": {
+  "categories": [
+   "banned_word"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_228": {
+  "categories": [
+   "retired_term"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_229": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_230": {
+  "categories": [
+   "missing_period"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_231": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_232": {
+  "categories": [
+   "missing_period",
+   "retired_tag"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_233": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_234": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_235": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_236": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_237": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_238": {
+  "categories": [
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Spending on endpoint security will grow 14% a year through 2030."
+  ]
+ },
+ "doc_239": {
+  "categories": [
+   "missing_period"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_240": {
+  "categories": [
+   "number_style"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_241": {
+  "categories": [
+   "missing_period",
+   "retired_term",
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Smaller vendors are quietly losing ground to platform players."
+  ]
+ },
+ "doc_242": {
+  "categories": [
+   "number_style",
+   "percent_style"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_243": {
+  "categories": [
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Nearly every large enterprise has already moved off legacy enterprise applications tools."
+  ]
+ },
+ "doc_244": {
+  "categories": [
+   "banned_word",
+   "invalid_tag",
+   "percent_style"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_245": {
+  "categories": [
+   "tag_count"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_246": {
+  "categories": [
+   "missing_section"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_247": {
+  "categories": [
+   "banned_word"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_248": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_249": {
+  "categories": [
+   "missing_period",
+   "title_length"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_250": {
+  "categories": [
+   "tag_count"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_251": {
+  "categories": [
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Edge networking is the fastest growing segment in enterprise IT."
+  ]
+ },
+ "doc_252": {
+  "categories": [
+   "number_style"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_253": {
+  "categories": [
+   "retired_term",
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Spending on PC devices will grow 14% a year through 2030."
+  ]
+ },
+ "doc_254": {
+  "categories": [
+   "invalid_tag",
+   "title_length"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_255": {
+  "categories": [
+   "banned_word",
+   "invalid_tag"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_256": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_257": {
+  "categories": [
+   "retired_term"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_258": {
+  "categories": [
+   "banned_word",
+   "retired_term",
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "The top vendor in PC devices controls 40% of the market.",
+   "Buyers have largely stopped funding new projects in PC devices."
+  ]
+ },
+ "doc_259": {
+  "categories": [
+   "missing_period",
+   "missing_section"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_260": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_261": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_262": {
+  "categories": [
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Smaller vendors are quietly losing ground to platform players."
+  ]
+ },
+ "doc_263": {
+  "categories": [
+   "retired_term"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_264": {
+  "categories": [
+   "retired_tag"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_265": {
+  "categories": [
+   "retired_term"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_266": {
+  "categories": [
+   "percent_style",
+   "retired_term"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_267": {
+  "categories": [
+   "banned_word",
+   "missing_period"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_268": {
+  "categories": [
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Smaller vendors are quietly losing ground to platform players."
+  ]
+ },
+ "doc_269": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_270": {
+  "categories": [
+   "number_style"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_271": {
+  "categories": [
+   "title_length",
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Buyers have largely stopped funding new projects in edge networking."
+  ]
+ },
+ "doc_272": {
+  "categories": [
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "It services is the fastest growing segment in enterprise IT."
+  ]
+ },
+ "doc_273": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_274": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_275": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_276": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_277": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_278": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_279": {
+  "categories": [
+   "percent_style"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_280": {
+  "categories": [
+   "banned_word",
+   "number_style",
+   "title_length"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_281": {
+  "categories": [
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "The top vendor in PC devices controls 40% of the market."
+  ]
+ },
+ "doc_282": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_283": {
+  "categories": [
+   "retired_term"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_284": {
+  "categories": [
+   "number_style",
+   "retired_tag"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_285": {
+  "categories": [
+   "invalid_tag"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_286": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_287": {
+  "categories": [
+   "retired_term"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_288": {
+  "categories": [
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Smaller vendors are quietly losing ground to platform players."
+  ]
+ },
+ "doc_289": {
+  "categories": [
+   "retired_term"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_290": {
+  "categories": [
+   "invalid_tag",
+   "percent_style"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_291": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_292": {
+  "categories": [
+   "invalid_tag",
+   "number_style"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_293": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_294": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_295": {
+  "categories": [
+   "retired_term"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_296": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_297": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_298": {
+  "categories": [
+   "missing_section"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_299": {
+  "categories": [
+   "invalid_tag",
+   "retired_term",
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Spending on IT services will grow 14% a year through 2030."
+  ]
+ },
+ "doc_300": {
+  "categories": [
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "It services is the fastest growing segment in enterprise IT."
+  ]
+ },
+ "doc_301": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_302": {
+  "categories": [
+   "number_style",
+   "retired_tag"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_303": {
+  "categories": [
+   "percent_style",
+   "retired_tag",
+   "retired_term"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_304": {
+  "categories": [
+   "invalid_tag",
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Nearly every large enterprise has already moved off legacy IT services tools."
+  ]
+ },
+ "doc_305": {
+  "categories": [
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Buyers have largely stopped funding new projects in data platforms."
+  ]
+ },
+ "doc_306": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_307": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_308": {
+  "categories": [
+   "missing_section"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_309": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_310": {
+  "categories": [
+   "percent_style"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_311": {
+  "categories": [
+   "retired_tag",
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Smaller vendors are quietly losing ground to platform players."
+  ]
+ },
+ "doc_312": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_313": {
+  "categories": [
+   "missing_period"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_314": {
+  "categories": [
+   "missing_period",
+   "retired_tag"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_315": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_316": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_317": {
+  "categories": [
+   "banned_word",
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Spending on cloud infrastructure will grow 14% a year through 2030.",
+   "Smaller vendors are quietly losing ground to platform players."
+  ]
+ },
+ "doc_318": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_319": {
+  "categories": [
+   "missing_period",
+   "percent_style",
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Endpoint security is the fastest growing segment in enterprise IT."
+  ]
+ },
+ "doc_320": {
+  "categories": [
+   "missing_section"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_321": {
+  "categories": [
+   "number_style"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_322": {
+  "categories": [
+   "missing_section",
+   "tag_count"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_323": {
+  "categories": [
+   "number_style",
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "The top vendor in AI infrastructure controls 40% of the market."
+  ]
+ },
+ "doc_324": {
+  "categories": [
+   "banned_word",
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Smaller vendors are quietly losing ground to platform players."
+  ]
+ },
+ "doc_325": {
+  "categories": [
+   "retired_term"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_326": {
+  "categories": [
+   "percent_style"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_327": {
+  "categories": [
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Smaller vendors are quietly losing ground to platform players."
+  ]
+ },
+ "doc_328": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_329": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_330": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_331": {
+  "categories": [
+   "missing_period",
+   "number_style",
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Pc devices is the fastest growing segment in enterprise IT."
+  ]
+ },
+ "doc_332": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_333": {
+  "categories": [
+   "missing_period",
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Pc devices is the fastest growing segment in enterprise IT."
+  ]
+ },
+ "doc_334": {
+  "categories": [
+   "banned_word",
+   "invalid_tag",
+   "missing_section"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_335": {
+  "categories": [
+   "number_style"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_336": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_337": {
+  "categories": [
+   "percent_style",
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "The top vendor in edge networking controls 40% of the market."
+  ]
+ },
+ "doc_338": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_339": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_340": {
+  "categories": [
+   "retired_term"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_341": {
+  "categories": [
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Spending on edge networking will grow 14% a year through 2030."
+  ]
+ },
+ "doc_342": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_343": {
+  "categories": [
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "The top vendor in enterprise applications controls 40% of the market."
+  ]
+ },
+ "doc_344": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_345": {
+  "categories": [
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "The top vendor in enterprise applications controls 40% of the market.",
+   "Buyers have largely stopped funding new projects in enterprise applications."
+  ]
+ },
+ "doc_346": {
+  "categories": [
+   "invalid_tag",
+   "title_length"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_347": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_348": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_349": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_350": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_351": {
+  "categories": [
+   "missing_period",
+   "percent_style"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_352": {
+  "categories": [
+   "retired_tag",
+   "retired_term"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_353": {
+  "categories": [
+   "title_length",
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Spending on edge networking will grow 14% a year through 2030."
+  ]
+ },
+ "doc_354": {
+  "categories": [
+   "missing_period",
+   "retired_tag"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_355": {
+  "categories": [
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Nearly every large enterprise has already moved off legacy AI infrastructure tools."
+  ]
+ },
+ "doc_356": {
+  "categories": [
+   "banned_word",
+   "missing_period"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_357": {
+  "categories": [
+   "invalid_tag",
+   "missing_period",
+   "number_style"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_358": {
+  "categories": [
+   "retired_term",
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Spending on endpoint security will grow 14% a year through 2030."
+  ]
+ },
+ "doc_359": {
+  "categories": [
+   "number_style"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_360": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_361": {
+  "categories": [
+   "missing_period"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_362": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_363": {
+  "categories": [
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "The top vendor in AI infrastructure controls 40% of the market.",
+   "Buyers have largely stopped funding new projects in AI infrastructure."
+  ]
+ },
+ "doc_364": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_365": {
+  "categories": [
+   "number_style",
+   "retired_term"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_366": {
+  "categories": [
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "The top vendor in endpoint security controls 40% of the market."
+  ]
+ },
+ "doc_367": {
+  "categories": [
+   "banned_word"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_368": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_369": {
+  "categories": [
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Spending on PC devices will grow 14% a year through 2030."
+  ]
+ },
+ "doc_370": {
+  "categories": [
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Buyers have largely stopped funding new projects in AI infrastructure."
+  ]
+ },
+ "doc_371": {
+  "categories": [
+   "missing_section"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_372": {
+  "categories": [
+   "retired_tag",
+   "title_length"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_373": {
+  "categories": [
+   "invalid_tag",
+   "percent_style",
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Spending on PC devices will grow 14% a year through 2030."
+  ]
+ },
+ "doc_374": {
+  "categories": [
+   "number_style",
+   "retired_term"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_375": {
+  "categories": [
+   "title_length"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_376": {
+  "categories": [
+   "banned_word",
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Endpoint security is the fastest growing segment in enterprise IT."
+  ]
+ },
+ "doc_377": {
+  "categories": [
+   "missing_section"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_378": {
+  "categories": [
+   "number_style"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_379": {
+  "categories": [
+   "missing_section",
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Nearly every large enterprise has already moved off legacy PC devices tools."
+  ]
+ },
+ "doc_380": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_381": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_382": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_383": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_384": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_385": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_386": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_387": {
+  "categories": [
+   "missing_period"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_388": {
+  "categories": [
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Spending on enterprise applications will grow 14% a year through 2030.",
+   "Nearly every large enterprise has already moved off legacy enterprise applications tools."
+  ]
+ },
+ "doc_389": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_390": {
+  "categories": [
+   "percent_style"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_391": {
+  "categories": [
+   "number_style"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_392": {
+  "categories": [
+   "invalid_tag"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_393": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_394": {
+  "categories": [
+   "invalid_tag"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_395": {
+  "categories": [
+   "invalid_tag"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_396": {
+  "categories": [
+   "missing_section",
+   "retired_term"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_397": {
+  "categories": [
+   "percent_style",
+   "retired_tag"
+  ],
+  "unsupported_sentences": []
+ },
+ "doc_398": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_399": {
+  "categories": [],
+  "unsupported_sentences": []
+ },
+ "doc_400": {
+  "categories": [
+   "unsupported_claim"
+  ],
+  "unsupported_sentences": [
+   "Endpoint security is the fastest growing segment in enterprise IT."
+  ]
+ }
+}

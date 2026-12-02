@@ -1,0 +1,136 @@
+{
+  "rules_only": {
+    "tp": 302,
+    "false_flags": 0,
+    "missed": 116,
+    "precision": 1.0,
+    "recall": 0.722,
+    "per_category": {
+      "banned_word": {
+        "tp": 36,
+        "fp": 0,
+        "fn": 0
+      },
+      "invalid_tag": {
+        "tp": 30,
+        "fp": 0,
+        "fn": 0
+      },
+      "missing_period": {
+        "tp": 31,
+        "fp": 0,
+        "fn": 0
+      },
+      "missing_section": {
+        "tp": 20,
+        "fp": 0,
+        "fn": 0
+      },
+      "number_style": {
+        "tp": 44,
+        "fp": 0,
+        "fn": 0
+      },
+      "percent_style": {
+        "tp": 31,
+        "fp": 0,
+        "fn": 0
+      },
+      "retired_tag": {
+        "tp": 32,
+        "fp": 0,
+        "fn": 0
+      },
+      "retired_term": {
+        "tp": 50,
+        "fp": 0,
+        "fn": 0
+      },
+      "tag_count": {
+        "tp": 15,
+        "fp": 0,
+        "fn": 0
+      },
+      "title_length": {
+        "tp": 13,
+        "fp": 0,
+        "fn": 0
+      },
+      "unsupported_claim": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 116
+      }
+    },
+    "editor_hours_manual": 80.0,
+    "editor_hours_assisted": 36.6,
+    "editor_hours_saved": 43.4
+  },
+  "rules_heuristic": {
+    "tp": 369,
+    "false_flags": 519,
+    "missed": 49,
+    "precision": 0.416,
+    "recall": 0.883,
+    "per_category": {
+      "banned_word": {
+        "tp": 36,
+        "fp": 0,
+        "fn": 0
+      },
+      "invalid_tag": {
+        "tp": 30,
+        "fp": 0,
+        "fn": 0
+      },
+      "missing_period": {
+        "tp": 31,
+        "fp": 0,
+        "fn": 0
+      },
+      "missing_section": {
+        "tp": 20,
+        "fp": 0,
+        "fn": 0
+      },
+      "number_style": {
+        "tp": 44,
+        "fp": 0,
+        "fn": 0
+      },
+      "percent_style": {
+        "tp": 31,
+        "fp": 0,
+        "fn": 0
+      },
+      "retired_tag": {
+        "tp": 32,
+        "fp": 0,
+        "fn": 0
+      },
+      "retired_term": {
+        "tp": 50,
+        "fp": 0,
+        "fn": 0
+      },
+      "tag_count": {
+        "tp": 15,
+        "fp": 0,
+        "fn": 0
+      },
+      "title_length": {
+        "tp": 13,
+        "fp": 0,
+        "fn": 0
+      },
+      "unsupported_claim": {
+        "tp": 67,
+        "fp": 519,
+        "fn": 49
+      }
+    },
+    "editor_hours_manual": 80.0,
+    "editor_hours_assisted": 39.7,
+    "editor_hours_saved": 40.3
+  }
+}

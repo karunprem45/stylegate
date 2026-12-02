@@ -1,0 +1,11 @@
+{
+  "allowed_tags": [
+    "Cloud Infrastructure", "Data and Analytics", "Artificial Intelligence",
+    "Security", "Devices", "Enterprise Applications", "Networking", "IT Services"
+  ],
+  "retired_tags": {
+    "Big Data": "Data and Analytics",
+    "Mobility": "Devices",
+    "Cognitive Systems": "Artificial Intelligence"
+  }
+}

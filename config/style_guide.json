@@ -1,0 +1,13 @@
+{
+  "retired_terms": {
+    "Big Data": "data and analytics",
+    "AI-powered": "AI-enabled",
+    "the cloud": "cloud",
+    "e-commerce": "ecommerce",
+    "on-prem": "on premises",
+    "Internet of Things devices": "IoT devices"
+  },
+  "banned_words": ["revolutionary", "game-changing", "best-in-class", "synergy"],
+  "spell_out_below": 10,
+  "percent_style": "%"
+}
